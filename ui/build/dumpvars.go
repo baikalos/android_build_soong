@@ -182,6 +182,7 @@ func dumpMakeVars(ctx Context, config Config, goals, vars []string, tmpDir strin
 var BannerVars = []string{
 	"PLATFORM_VERSION_CODENAME",
 	"PLATFORM_VERSION",
+	"BAIKAL_VERSION",
 	"CR_VERSION",
 	"PRODUCT_SOURCE_ROOT_DIRS",
 	"TARGET_DEVICE",
@@ -194,6 +195,7 @@ var BannerVars = []string{
 	"TARGET_2ND_ARCH",
 	"TARGET_2ND_ARCH_VARIANT",
 	"TARGET_2ND_CPU_VARIANT",
+	"TARGET_KERNEL_VERSION",
 	"HOST_OS",
 	"HOST_OS_EXTRA",
 	"HOST_CROSS_OS",

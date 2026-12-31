@@ -156,6 +156,7 @@ var (
 		"cortex-a75": "${config.Arm64CortexA75Cflags}",
 		"cortex-a76": "${config.Arm64CortexA76Cflags}",
 		"kryo":       "${config.Arm64KryoCflags}",
+		"kryo300":    "${config.Arm64Kryo385Cflags}",
 		"kryo385":    "${config.Arm64Kryo385Cflags}",
 		"kryo785":    "${config.Arm64Kryo785Cflags}",
 		"exynos-m1":  "${config.Arm64ExynosM1Cflags}",

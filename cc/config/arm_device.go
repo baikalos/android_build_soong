@@ -242,6 +242,7 @@ var (
 		"cortex-a76":     "${config.ArmCortexA76Cflags}",
 		"krait":          "${config.ArmKraitCflags}",
 		"kryo":           "${config.ArmKryoCflags}",
+		"kryo300":        "${config.ArmKryo385Cflags}",
 		"kryo385":        "${config.ArmKryo385Cflags}",
 		"exynos-m1":      "${config.ArmCortexA53Cflags}",
 		"exynos-m2":      "${config.ArmCortexA53Cflags}",
